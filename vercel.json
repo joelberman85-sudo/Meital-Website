@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/ai-answer-8n4yb6",
+      "destination": "/quiet-depression-psychotherapy",
+      "statusCode": 301
+    },
+    {
+      "source": "/ai-answer-8n4yb6/",
+      "destination": "/quiet-depression-psychotherapy",
+      "statusCode": 301
+    }
+  ]
+}
